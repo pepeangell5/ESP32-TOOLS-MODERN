@@ -224,6 +224,6 @@ Tambien puedes usar el binario fusionado con una herramienta compatible con ESP3
 
 ## Redes sociales
 
-- Instagram: https://instagram.com/pepeangelll
+- Instagram: https://instagram.com/esp32_tools
 - Facebook: https://www.facebook.com/esp32tools/
 - GitHub: https://github.com/pepeangell5
