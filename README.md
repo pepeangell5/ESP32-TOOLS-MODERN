@@ -8,7 +8,7 @@ Firmware multi-herramienta para ESP32 con interfaz moderna en pantalla TFT, pens
 
 Puedes flashear desde GitHub Pages con la pagina incluida en este repositorio:
 
-https://pepeangell5.github.io/ESP32-TOOLS-MODERN/
+https://pathum.github.io/ESP32-TOOLS-MODERN/
 
 Archivos usados por el flasher:
 
