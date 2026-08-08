@@ -8,7 +8,7 @@ Firmware multi-herramienta para ESP32 con interfaz moderna en pantalla TFT, pens
 
 Puedes flashear desde GitHub Pages con la pagina incluida en este repositorio:
 
-https://pepeangell5.github.io/ESP32-TOOLS-MODERN/
+https://pathum25.github.io/ESP32-TOOLS-MODERN/
 
 Archivos usados por el flasher:
 
@@ -203,7 +203,7 @@ pio run
 El binario de aplicacion queda en:
 
 ```text
-.pio/build/esp32dev/firmware.bin
+pio/build/esp32dev/firmware.bin
 ```
 
 El binario fusionado para el web flasher queda en:
@@ -225,5 +225,5 @@ Tambien puedes usar el binario fusionado con una herramienta compatible con ESP3
 ## Redes sociales
 
 - Instagram: https://instagram.com/esp32_tools
-- Facebook: https://www.facebook.com/esp32tools/
-- GitHub: https://github.com/pepeangell5
+- Facebook: https://www.facebook.com/pathum lakmal/
+- GitHub: https://github.com/pathum25 
